@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/poojithaboinapalli97-collab/Leetcode-problems/tree/master/0001-two-sum) |
+| [0200-number-of-islands](https://github.com/poojithaboinapalli97-collab/Leetcode-problems/tree/master/0200-number-of-islands) |
 | [0217-contains-duplicate](https://github.com/poojithaboinapalli97-collab/Leetcode-problems/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/poojithaboinapalli97-collab/Leetcode-problems/tree/master/0268-missing-number) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/poojithaboinapalli97-collab/Leetcode-problems/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
@@ -50,4 +51,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/poojithaboinapalli97-collab/Leetcode-problems/tree/master/0268-missing-number) |
+## Depth-First Search
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/poojithaboinapalli97-collab/Leetcode-problems/tree/master/0200-number-of-islands) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/poojithaboinapalli97-collab/Leetcode-problems/tree/master/0200-number-of-islands) |
+## Union-Find
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/poojithaboinapalli97-collab/Leetcode-problems/tree/master/0200-number-of-islands) |
+## Matrix
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/poojithaboinapalli97-collab/Leetcode-problems/tree/master/0200-number-of-islands) |
 <!---LeetCode Topics End-->
