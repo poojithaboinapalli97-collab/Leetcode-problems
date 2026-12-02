@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0234-palindrome-linked-list](https://github.com/poojithaboinapalli97-collab/Leetcode-problems/tree/master/0234-palindrome-linked-list) |
 | [0344-reverse-string](https://github.com/poojithaboinapalli97-collab/Leetcode-problems/tree/master/0344-reverse-string) |
 | [0541-reverse-string-ii](https://github.com/poojithaboinapalli97-collab/Leetcode-problems/tree/master/0541-reverse-string-ii) |
 ## Math
@@ -67,4 +68,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/poojithaboinapalli97-collab/Leetcode-problems/tree/master/0200-number-of-islands) |
+## Linked List
+|  |
+| ------- |
+| [0234-palindrome-linked-list](https://github.com/poojithaboinapalli97-collab/Leetcode-problems/tree/master/0234-palindrome-linked-list) |
+## Stack
+|  |
+| ------- |
+| [0234-palindrome-linked-list](https://github.com/poojithaboinapalli97-collab/Leetcode-problems/tree/master/0234-palindrome-linked-list) |
+## Recursion
+|  |
+| ------- |
+| [0234-palindrome-linked-list](https://github.com/poojithaboinapalli97-collab/Leetcode-problems/tree/master/0234-palindrome-linked-list) |
 <!---LeetCode Topics End-->
