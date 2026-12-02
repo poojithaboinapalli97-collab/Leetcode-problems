@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/poojithaboinapalli97-collab/Leetcode-problems/tree/master/0200-number-of-islands) |
 | [0217-contains-duplicate](https://github.com/poojithaboinapalli97-collab/Leetcode-problems/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/poojithaboinapalli97-collab/Leetcode-problems/tree/master/0268-missing-number) |
+| [1266-minimum-time-visiting-all-points](https://github.com/poojithaboinapalli97-collab/Leetcode-problems/tree/master/1266-minimum-time-visiting-all-points) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/poojithaboinapalli97-collab/Leetcode-problems/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 ## Hash Table
 |  |
@@ -39,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0007-reverse-integer](https://github.com/poojithaboinapalli97-collab/Leetcode-problems/tree/master/0007-reverse-integer) |
 | [0268-missing-number](https://github.com/poojithaboinapalli97-collab/Leetcode-problems/tree/master/0268-missing-number) |
+| [1266-minimum-time-visiting-all-points](https://github.com/poojithaboinapalli97-collab/Leetcode-problems/tree/master/1266-minimum-time-visiting-all-points) |
 ## Sorting
 |  |
 | ------- |
@@ -80,4 +82,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0234-palindrome-linked-list](https://github.com/poojithaboinapalli97-collab/Leetcode-problems/tree/master/0234-palindrome-linked-list) |
+## Geometry
+|  |
+| ------- |
+| [1266-minimum-time-visiting-all-points](https://github.com/poojithaboinapalli97-collab/Leetcode-problems/tree/master/1266-minimum-time-visiting-all-points) |
 <!---LeetCode Topics End-->
