@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0234-palindrome-linked-list](https://github.com/poojithaboinapalli97-collab/Leetcode-problems/tree/master/0234-palindrome-linked-list) |
 | [0344-reverse-string](https://github.com/poojithaboinapalli97-collab/Leetcode-problems/tree/master/0344-reverse-string) |
 | [0541-reverse-string-ii](https://github.com/poojithaboinapalli97-collab/Leetcode-problems/tree/master/0541-reverse-string-ii) |
+| [0876-middle-of-the-linked-list](https://github.com/poojithaboinapalli97-collab/Leetcode-problems/tree/master/0876-middle-of-the-linked-list) |
 ## Math
 |  |
 | ------- |
@@ -81,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0234-palindrome-linked-list](https://github.com/poojithaboinapalli97-collab/Leetcode-problems/tree/master/0234-palindrome-linked-list) |
+| [0876-middle-of-the-linked-list](https://github.com/poojithaboinapalli97-collab/Leetcode-problems/tree/master/0876-middle-of-the-linked-list) |
 ## Stack
 |  |
 | ------- |
