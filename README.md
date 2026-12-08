@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/poojithaboinapalli97-collab/Leetcode-problems/tree/master/0209-minimum-size-subarray-sum) |
 | [0217-contains-duplicate](https://github.com/poojithaboinapalli97-collab/Leetcode-problems/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/poojithaboinapalli97-collab/Leetcode-problems/tree/master/0268-missing-number) |
+| [0322-coin-change](https://github.com/poojithaboinapalli97-collab/Leetcode-problems/tree/master/0322-coin-change) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/poojithaboinapalli97-collab/Leetcode-problems/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [1266-minimum-time-visiting-all-points](https://github.com/poojithaboinapalli97-collab/Leetcode-problems/tree/master/1266-minimum-time-visiting-all-points) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/poojithaboinapalli97-collab/Leetcode-problems/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
@@ -73,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/poojithaboinapalli97-collab/Leetcode-problems/tree/master/0200-number-of-islands) |
+| [0322-coin-change](https://github.com/poojithaboinapalli97-collab/Leetcode-problems/tree/master/0322-coin-change) |
 ## Union-Find
 |  |
 | ------- |
@@ -106,4 +108,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/poojithaboinapalli97-collab/Leetcode-problems/tree/master/0209-minimum-size-subarray-sum) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/poojithaboinapalli97-collab/Leetcode-problems/tree/master/0322-coin-change) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/poojithaboinapalli97-collab/Leetcode-problems/tree/master/0322-coin-change) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/poojithaboinapalli97-collab/Leetcode-problems/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->
