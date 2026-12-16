@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0007-reverse-integer](https://github.com/poojithaboinapalli97-collab/Leetcode-problems/tree/master/0007-reverse-integer) |
 | [0268-missing-number](https://github.com/poojithaboinapalli97-collab/Leetcode-problems/tree/master/0268-missing-number) |
+| [0509-fibonacci-number](https://github.com/poojithaboinapalli97-collab/Leetcode-problems/tree/master/0509-fibonacci-number) |
 | [0779-k-th-symbol-in-grammar](https://github.com/poojithaboinapalli97-collab/Leetcode-problems/tree/master/0779-k-th-symbol-in-grammar) |
 | [1266-minimum-time-visiting-all-points](https://github.com/poojithaboinapalli97-collab/Leetcode-problems/tree/master/1266-minimum-time-visiting-all-points) |
 ## Sorting
@@ -99,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0234-palindrome-linked-list](https://github.com/poojithaboinapalli97-collab/Leetcode-problems/tree/master/0234-palindrome-linked-list) |
+| [0509-fibonacci-number](https://github.com/poojithaboinapalli97-collab/Leetcode-problems/tree/master/0509-fibonacci-number) |
 | [0779-k-th-symbol-in-grammar](https://github.com/poojithaboinapalli97-collab/Leetcode-problems/tree/master/0779-k-th-symbol-in-grammar) |
 ## Geometry
 |  |
@@ -116,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/poojithaboinapalli97-collab/Leetcode-problems/tree/master/0322-coin-change) |
+| [0509-fibonacci-number](https://github.com/poojithaboinapalli97-collab/Leetcode-problems/tree/master/0509-fibonacci-number) |
 ## Knapsack Problem
 |  |
 | ------- |
@@ -132,4 +135,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0051-n-queens](https://github.com/poojithaboinapalli97-collab/Leetcode-problems/tree/master/0051-n-queens) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/poojithaboinapalli97-collab/Leetcode-problems/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
