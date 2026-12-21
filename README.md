@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/poojithaboinapalli97-collab/Leetcode-problems/tree/master/0268-missing-number) |
 | [0322-coin-change](https://github.com/poojithaboinapalli97-collab/Leetcode-problems/tree/master/0322-coin-change) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/poojithaboinapalli97-collab/Leetcode-problems/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [0977-squares-of-a-sorted-array](https://github.com/poojithaboinapalli97-collab/Leetcode-problems/tree/master/0977-squares-of-a-sorted-array) |
 | [1266-minimum-time-visiting-all-points](https://github.com/poojithaboinapalli97-collab/Leetcode-problems/tree/master/1266-minimum-time-visiting-all-points) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/poojithaboinapalli97-collab/Leetcode-problems/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/poojithaboinapalli97-collab/Leetcode-problems/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -45,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/poojithaboinapalli97-collab/Leetcode-problems/tree/master/0344-reverse-string) |
 | [0541-reverse-string-ii](https://github.com/poojithaboinapalli97-collab/Leetcode-problems/tree/master/0541-reverse-string-ii) |
 | [0876-middle-of-the-linked-list](https://github.com/poojithaboinapalli97-collab/Leetcode-problems/tree/master/0876-middle-of-the-linked-list) |
+| [0977-squares-of-a-sorted-array](https://github.com/poojithaboinapalli97-collab/Leetcode-problems/tree/master/0977-squares-of-a-sorted-array) |
 ## Math
 |  |
 | ------- |
@@ -58,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0217-contains-duplicate](https://github.com/poojithaboinapalli97-collab/Leetcode-problems/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/poojithaboinapalli97-collab/Leetcode-problems/tree/master/0268-missing-number) |
+| [0977-squares-of-a-sorted-array](https://github.com/poojithaboinapalli97-collab/Leetcode-problems/tree/master/0977-squares-of-a-sorted-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/poojithaboinapalli97-collab/Leetcode-problems/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Binary Search
 |  |
