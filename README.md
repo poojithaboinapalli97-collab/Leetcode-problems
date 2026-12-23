@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/poojithaboinapalli97-collab/Leetcode-problems/tree/master/0001-two-sum) |
+| [0014-longest-common-prefix](https://github.com/poojithaboinapalli97-collab/Leetcode-problems/tree/master/0014-longest-common-prefix) |
 | [0027-remove-element](https://github.com/poojithaboinapalli97-collab/Leetcode-problems/tree/master/0027-remove-element) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/poojithaboinapalli97-collab/Leetcode-problems/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0051-n-queens](https://github.com/poojithaboinapalli97-collab/Leetcode-problems/tree/master/0051-n-queens) |
@@ -33,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/poojithaboinapalli97-collab/Leetcode-problems/tree/master/0014-longest-common-prefix) |
 | [0344-reverse-string](https://github.com/poojithaboinapalli97-collab/Leetcode-problems/tree/master/0344-reverse-string) |
 | [0541-reverse-string-ii](https://github.com/poojithaboinapalli97-collab/Leetcode-problems/tree/master/0541-reverse-string-ii) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/poojithaboinapalli97-collab/Leetcode-problems/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
@@ -157,4 +159,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1094-car-pooling](https://github.com/poojithaboinapalli97-collab/Leetcode-problems/tree/master/1094-car-pooling) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/poojithaboinapalli97-collab/Leetcode-problems/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
